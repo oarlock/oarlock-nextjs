@@ -1,26 +1,436 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ─── Fonts ─── */
+@font-face {
+  font-family: "GothamBlack";
+  src: url("/fonts/oarlock/Gotham-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
 }
 
+@font-face {
+  font-family: "GothamBook";
+  src: url("/fonts/oarlock/Gotham-Book.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GothamMedium";
+  src: url("/fonts/oarlock/gotham-medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ─── Theme tokens (direct hex — no nested var() chains) ─── */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-brand: #24305e;
+  --color-green: #00b38a;
+  --color-blue: #3c8cef;
+  --color-light-blue: #bbe4f9;
+  --color-background: #ffffff;
+  --color-foreground: #24305e;
+  --font-sans: "GothamBook", ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Base ─── */
+html {
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #24305e;
+  font-family: "GothamBook", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #24305e;
+}
+
+/* ─── Font utilities ─── */
+.font-gotham-black {
+  font-family: "GothamBlack", sans-serif;
+}
+
+.font-gotham-book {
+  font-family: "GothamBook", sans-serif;
+}
+
+.font-gotham-medium {
+  font-family: "GothamMedium", sans-serif;
+}
+
+/* ─── Brand utilities (explicit hex to avoid Tailwind conflicts) ─── */
+.text-brand {
+  color: #24305e;
+}
+
+.bg-brand {
+  background-color: #24305e;
+}
+
+.text-green {
+  color: #00b38a;
+}
+
+.bg-green {
+  background-color: #00b38a;
+}
+
+.text-blue {
+  color: #3c8cef;
+}
+
+.bg-blue {
+  background-color: #3c8cef;
+}
+
+.bg-half-brand {
+  background: linear-gradient(90deg, #24305e 50%, #ffffff 50%);
+}
+
+/* ─── Layout ─── */
+.site-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .site-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.header-shadow {
+  box-shadow: 0 4px 22px 0 rgba(0, 0, 0, 0.14);
+}
+
+/* Main navigation — matches original HTML navbar sizing */
+.nav-link-item {
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  line-height: 1.2;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.nav-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #24305e;
+  color: #ffffff;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  height: 56px;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #1a2345;
+  color: #ffffff;
+}
+
+.spacing-top {
+  height: 110px;
+  width: 100%;
+}
+
+/* ─── Buttons ─── */
+.btn-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #24305e;
+  color: #ffffff;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 16px;
+  height: 50px;
+  padding: 0 1.25rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  .btn-brand {
+    font-size: 18px;
+    height: 56px;
+    padding: 0 1.5rem;
+  }
+}
+
+.btn-brand:hover {
+  background-color: #1a2345;
+  color: #ffffff;
+}
+
+.btn-brand-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #ffffff;
+  color: #24305e;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  height: 56px;
+  padding: 0 1.5rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-brand-light:hover {
+  background-color: #f3f4f6;
+  color: #24305e;
+}
+
+.btn-brand-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #ffffff;
+  color: #00b38a;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  height: 56px;
+  padding: 0 1.5rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-brand-green:hover {
+  background-color: #f3f4f6;
+  color: #00b38a;
+}
+
+.btn-outline-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  border: 3px solid #24305e;
+  background-color: transparent;
+  color: #24305e;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  height: 56px;
+  padding: 0 1.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-brand:hover {
+  background-color: #24305e;
+  color: #ffffff;
+}
+
+.btn-outline-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  border: 3px solid #ffffff;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  height: 56px;
+  padding: 0 1.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-white:hover {
+  background-color: #ffffff;
+  color: #00b38a;
+}
+
+.btn-brand-full {
+  display: block;
+  width: 100%;
+  background-color: #24305e;
+  color: #ffffff;
+  font-family: "GothamBlack", sans-serif;
+  font-size: 18px;
+  padding: 0.75rem 0;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+/* ─── Service cards ─── */
+.card-service {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.card-service:hover,
+.card-service.active {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card-service .card-footer {
+  visibility: hidden;
+}
+
+@media (max-width: 768px) {
+  .card-service .card-footer {
+    visibility: visible;
+  }
+
+  .card-service {
+    min-height: auto;
+  }
+}
+
+.card-service:hover .card-footer,
+.card-service.active .card-footer {
+  visibility: visible;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 22px 0 rgba(0, 0, 0, 0.12);
+}
+
+/* ─── Testimonial ─── */
+.testimonial-quote-wrap {
+  position: relative;
+  padding-top: 1.5rem;
+}
+
+/* ─── Background decorations ─── */
+.bg-oval-blue {
+  background-image: url("/images/Oval_blue.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.bg-oval-white-circle {
+  background-image: url("/images/circle_white.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+.bg-we-focus {
+  background: url("/images/we_focus_left.png") left bottom no-repeat,
+    url("/images/we_focus_middle.png") center bottom no-repeat,
+    url("/images/we_focus_right.png") right bottom no-repeat,
+    #bbe4f9;
+}
+
+.landing-section-alt {
+  background-color: #e7f6f1;
+}
+
+/* ─── iPhone mockup (single_product style) ─── */
+.iphone-x {
+  position: relative;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 280px;
+  height: 560px;
+  border-radius: 36px;
+  box-shadow: 0 0 0 10px #1f1f1f, 0 0 0 12px #191919, 0 0 0 18px #111;
+  background-color: #1a1a2e;
+  background-size: cover;
+  background-position: center;
+}
+
+.iphone-x::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56%;
+  height: 28px;
+  background-color: #1f1f1f;
+  border-radius: 0 0 36px 36px;
+}
+
+@media (min-width: 640px) {
+  .iphone-x {
+    max-width: 300px;
+    height: 600px;
+  }
+}
+
+/* ─── Carousel dots ─── */
+.carousel-dot {
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  background-color: #ffffff;
+  border: 3px solid #24305e;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.carousel-dot.active {
+  background-color: #24305e;
+}
+
+.carousel-dot-white {
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  background-color: #00b38a;
+  border: 3px solid #ffffff;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.carousel-dot-white.active {
+  background-color: #ffffff;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .spacing-top {
+    height: 5px;
+  }
+
+  .bg-half-brand {
+    background: #24305e;
+  }
 }
