@@ -1,0 +1,679 @@
+{
+  "$schema": "See lib/case-studies-data.ts for the typed schema. Each study renders from `blocks`; block `type` selects the layout pattern and design fields control the look.",
+  "caseStudies": [
+    {
+      "slug": "ai-legacy-modernization",
+      "title": "AI-Powered Legacy Modernization Platform",
+      "client": "Global Enterprise Software Organization",
+      "industry": "Enterprise Software / AI",
+      "services": ["AI Engineering", "Platform Architecture", "Legacy Modernization", "Graph Databases"],
+      "summary": "We built an AI-assisted platform that reads decades-old Perl codebases, maps their hidden business logic into living dependency graphs, and accelerates migration to modern Python services — all running on secure, on-premise AI.",
+      "image": "/images/case-studies/ai-legacy-modernization/hero.png",
+      "heroEyebrow": "Enterprise · AI & Modernization",
+      "featured": true,
+      "heroMetrics": [
+        { "value": "70%", "label": "less manual analysis effort" },
+        { "value": "3x", "label": "faster migration to Python" },
+        { "value": "50K+", "label": "legacy files mapped" },
+        { "value": "100%", "label": "on-premise, secure AI" }
+      ],
+      "confidentiality": "This case study has been generalized to protect client confidentiality while accurately reflecting the engineering approach and solution architecture delivered by Oarlock Labs.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "label": "The Challenge",
+          "title": "Decades of business logic, locked inside legacy code",
+          "body": [
+            "The client's most critical systems ran on tens of thousands of aging Perl files — code written over 15+ years by engineers who had long since moved on. The business rules that kept the company running were buried in undocumented scripts, with no map of what depended on what.",
+            "Every modernization attempt stalled at the same wall: no team could confidently say what a change would break. Estimating a migration meant weeks of manual code archaeology, and the risk of quietly breaking a revenue-critical workflow made leadership hesitant to touch it at all."
+          ],
+          "image": "/images/case-studies/ai-legacy-modernization/challenge.png",
+          "imageCaption": "Untangling undocumented dependencies across a sprawling legacy codebase.",
+          "background": "tinted"
+        },
+        {
+          "type": "list",
+          "label": "Objectives",
+          "title": "What the platform had to deliver",
+          "variant": "check",
+          "columns": 2,
+          "background": "white",
+          "items": [
+            "Automatically understand legacy code without human archaeology",
+            "Visualize the true dependency map of the entire system",
+            "Accelerate migration from Perl to modern Python services",
+            "Keep every line of code and AI inference inside the enterprise network",
+            "Reduce modernization risk with automated validation"
+          ]
+        },
+        {
+          "type": "narrative",
+          "label": "Our Solution",
+          "title": "An AI engineering platform that reads code the way a senior architect would",
+          "body": [
+            "We designed a platform that parses source code into Abstract Syntax Trees, then builds a Neo4j dependency graph that captures every relationship between files, functions, and data flows. On top of that graph, we layered AI agents that explain what code does, surface hidden business logic, and draft migration paths to Python.",
+            "Everything is exposed through a clean React engineering dashboard — so architects can explore the system visually, ask the AI questions about any component, and plan migrations with confidence instead of guesswork."
+          ],
+          "image": "/images/case-studies/ai-legacy-modernization/solution.png",
+          "imageCaption": "The engineering dashboard: dependency intelligence meets AI code understanding.",
+          "reversed": true,
+          "background": "white"
+        },
+        {
+          "type": "flow",
+          "label": "How It Works",
+          "title": "From raw legacy code to migration-ready intelligence",
+          "background": "brand",
+          "steps": [
+            "Source Code",
+            "AST Parsing",
+            "Neo4j Dependency Graph",
+            "AI Code Analysis",
+            "Migration Assistant",
+            "React Dashboard"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "What We Engineered",
+          "title": "Our contribution to the platform",
+          "variant": "check",
+          "columns": 2,
+          "background": "tinted",
+          "items": [
+            "Python backend services and parsing pipelines",
+            "REST APIs powering the engineering dashboard",
+            "Neo4j graph modelling for dependency intelligence",
+            "React dashboards for visual system exploration",
+            "AI agent workflows for code understanding & migration",
+            "Automated validation using Gherkin-based specs",
+            "Secure integration with locally-deployed LLMs"
+          ]
+        },
+        {
+          "type": "showcase",
+          "title": "See the whole system at a glance",
+          "caption": "Interactive dependency graphs turn an opaque legacy monolith into a system architects can actually navigate.",
+          "image": "/images/case-studies/ai-legacy-modernization/showcase.png",
+          "background": "white"
+        },
+        {
+          "type": "stats",
+          "label": "Business Impact",
+          "title": "Modernization that finally moved forward",
+          "background": "brand",
+          "stats": [
+            { "value": "70%", "label": "reduction in code analysis effort" },
+            { "value": "3x", "label": "faster Perl-to-Python migration" },
+            { "value": "50K+", "label": "files mapped into a live graph" },
+            { "value": "0", "label": "code or data leaving the network" }
+          ]
+        },
+        {
+          "type": "capabilities",
+          "label": "Capabilities",
+          "title": "What each capability unlocked",
+          "background": "white",
+          "rows": [
+            { "capability": "Dependency Graphs", "value": "Instant visual understanding of complex systems" },
+            { "capability": "AI Code Analysis", "value": "Faster comprehension of undocumented logic" },
+            { "capability": "Migration Workflow", "value": "Dramatically reduced modernization effort" },
+            { "capability": "React Dashboard", "value": "Operational visibility for engineering teams" },
+            { "capability": "Secure Local AI", "value": "Enterprise compliance with zero data exposure" }
+          ]
+        },
+        {
+          "type": "techStack",
+          "label": "Technology",
+          "title": "Built with",
+          "background": "tinted",
+          "items": ["Python", "React", "REST APIs", "Neo4j", "AST Parsing", "AI Agents", "Local LLMs", "Gherkin", "Git", "Enterprise Security"]
+        },
+        {
+          "type": "quote",
+          "background": "blue",
+          "quote": "Oarlock Labs turned a decade of undocumented legacy code into a system our architects could finally see, understand, and modernize with confidence.",
+          "author": "Engineering Leadership",
+          "role": "Global Enterprise Software Organization"
+        }
+      ]
+    },
+    {
+      "slug": "filemyreturn-tax-platform",
+      "title": "FileMyReturn — Scalable Digital Tax Filing Platform",
+      "client": "FileMyReturn (Rai Tax Consultants)",
+      "industry": "FinTech / Tax & Compliance",
+      "services": ["Full-Stack Development", "Cloud Architecture", "Security & DSC", "Real-Time Systems"],
+      "summary": "We engineered FileMyReturn end-to-end — a secure digital tax ecosystem with a public self-service portal, an internal operations platform for tax professionals, cloud-based digital signing, and infrastructure built to survive tax-season traffic spikes.",
+      "image": "/images/case-studies/filemyreturn-tax-platform/hero.png",
+      "heroEyebrow": "FinTech · Full Platform Build",
+      "featured": true,
+      "heroMetrics": [
+        { "value": "99.9%", "label": "uptime through peak tax season" },
+        { "value": "100K+", "label": "returns processed" },
+        { "value": "60%", "label": "less manual processing" },
+        { "value": "24/7", "label": "real-time consultant collaboration" }
+      ],
+      "confidentiality": "This document summarizes engineering contributions and solution patterns while omitting proprietary implementation details and sensitive client information.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "label": "The Challenge",
+          "title": "One platform, three very different users",
+          "body": [
+            "FileMyReturn needed to serve individual taxpayers, corporate employees, and internal Chartered Accountants — through a single, unified ecosystem. Each group needed a completely different experience, but all of them touched the same highly sensitive financial data.",
+            "The platform had to handle Digital Signature Certificates for legally-compliant signing, absorb enormous seasonal traffic spikes without going down, and automate filing workflows in a domain where no official public integration existed. It had to be secure, scalable, and reliable from day one."
+          ],
+          "image": "/images/case-studies/filemyreturn-tax-platform/challenge.png",
+          "imageCaption": "A unified ecosystem serving taxpayers, corporates, and tax professionals.",
+          "background": "tinted"
+        },
+        {
+          "type": "list",
+          "label": "Objectives",
+          "title": "What we set out to build",
+          "variant": "check",
+          "columns": 2,
+          "background": "white",
+          "items": [
+            "Build the entire platform end-to-end, from concept to production",
+            "Create distinct experiences for taxpayers and internal operations",
+            "Support secure document management and DSC signing workflows",
+            "Guarantee high availability during peak filing season",
+            "Automate filing and boost consultant productivity"
+          ]
+        },
+        {
+          "type": "narrative",
+          "label": "Our Solution",
+          "title": "A complete, secure, full-stack tax ecosystem",
+          "body": [
+            "We architected the entire platform on React, Node.js, MongoDB, AWS, and Google Cloud. Taxpayers and corporate employees get a self-service portal to file returns and manage documents, while Chartered Accountants work from a dedicated operations dashboard to manage filings, approvals, and client communication.",
+            "We built secure cloud-hosted DSC integration for compliant digital signing, a custom integration layer to automate submissions where no public API existed, reusable validation libraries shared across modules, and WebSocket-based real-time messaging that connects clients and consultants instantly."
+          ],
+          "image": "/images/case-studies/filemyreturn-tax-platform/solution.png",
+          "imageCaption": "Public self-service portal and internal consultant operations panel.",
+          "reversed": true,
+          "background": "white"
+        },
+        {
+          "type": "flow",
+          "label": "Architecture",
+          "title": "The end-to-end filing workflow",
+          "background": "brand",
+          "steps": [
+            "Public Portal",
+            "Authentication",
+            "Document Upload",
+            "Validation Engine",
+            "Consultant Dashboard",
+            "DSC Signing",
+            "Submission Layer",
+            "Status Tracking"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "Key Engineering Contributions",
+          "title": "What we delivered",
+          "variant": "check",
+          "columns": 2,
+          "background": "tinted",
+          "items": [
+            "Architected the complete platform from scratch",
+            "Built public portals for individuals and corporate employees",
+            "Delivered an internal operations panel for tax consultants",
+            "Engineered secure cloud-based DSC signing integration",
+            "Designed load-balanced, high-availability infrastructure",
+            "Built a custom automation layer for submission workflows",
+            "Created reusable validation libraries across modules",
+            "Developed WebSocket real-time client–consultant messaging"
+          ]
+        },
+        {
+          "type": "showcase",
+          "title": "Built for the busiest days of the year",
+          "caption": "A load-balanced architecture that stays fast and available when filing volume peaks.",
+          "image": "/images/case-studies/filemyreturn-tax-platform/showcase.png",
+          "background": "white"
+        },
+        {
+          "type": "stats",
+          "label": "Business Impact",
+          "title": "Results that hold up under pressure",
+          "background": "brand",
+          "stats": [
+            { "value": "99.9%", "label": "uptime during peak filing season" },
+            { "value": "100K+", "label": "returns processed on the platform" },
+            { "value": "60%", "label": "reduction in manual processing effort" },
+            { "value": "100%", "label": "legally-compliant digital signing" }
+          ]
+        },
+        {
+          "type": "capabilities",
+          "label": "Capabilities",
+          "title": "Capability to business value",
+          "background": "white",
+          "rows": [
+            { "capability": "Public Tax Portal", "value": "Frictionless digital self-service experience" },
+            { "capability": "Internal Operations Panel", "value": "Efficient CA workflow management" },
+            { "capability": "DSC Integration", "value": "Legally compliant digital signing" },
+            { "capability": "Load Balancing", "value": "High availability during peak filing" },
+            { "capability": "Realtime Messaging", "value": "Faster client–consultant collaboration" },
+            { "capability": "Automation", "value": "Dramatically reduced manual effort" }
+          ]
+        },
+        {
+          "type": "techStack",
+          "label": "Technology",
+          "title": "Built with",
+          "background": "tinted",
+          "items": ["Node.js", "React", "MongoDB", "AWS", "Google Cloud", "WebSockets", "REST APIs", "Digital Signature Integration", "Load Balancing", "JavaScript"]
+        },
+        {
+          "type": "quote",
+          "background": "blue",
+          "quote": "Oarlock Labs built our entire platform from the ground up — and it didn't flinch during the busiest tax season of the year.",
+          "author": "Founder",
+          "role": "FileMyReturn"
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-digital-transformation",
+      "title": "Enterprise Digital Transformation & Engineering Leadership",
+      "client": "Global Sportswear & Retail Enterprise",
+      "industry": "Retail / Sportswear",
+      "services": ["Engineering Leadership", "Platform Architecture", "Infrastructure Modernization", "Team Enablement"],
+      "summary": "A globally-recognized sportswear brand needed to modernize its internal engineering platform. As lead engineers, we architected a new enterprise dashboard, migrated legacy Node.js infrastructure to the latest LTS, and established the engineering practices that got multiple teams shipping faster.",
+      "image": "/images/case-studies/enterprise-digital-transformation/hero.png",
+      "heroEyebrow": "Enterprise · Engineering Leadership",
+      "featured": false,
+      "heroMetrics": [
+        { "value": "40%", "label": "faster feature delivery" },
+        { "value": "Legacy → LTS", "label": "Node.js modernized" },
+        { "value": "Multi-team", "label": "engineering alignment" },
+        { "value": "↓ Debt", "label": "reduced technical debt" }
+      ],
+      "confidentiality": "This case study has been generalized to respect client confidentiality while accurately representing the engineering leadership, architectural decisions, and business outcomes delivered by Oarlock Labs.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "label": "The Challenge",
+          "title": "Aging tooling was slowing a global engineering org",
+          "body": [
+            "A leading international retail and sportswear enterprise was running its internal teams on aging tooling, legacy Node.js runtimes, and fragmented development workflows. Feature delivery was slow, maintenance costs were climbing, and productivity suffered across multiple engineering teams.",
+            "On top of that, complex enterprise network and VPN restrictions made even basic package management a daily battle — quietly draining hours from every developer's week."
+          ],
+          "image": "/images/case-studies/enterprise-digital-transformation/challenge.png",
+          "imageCaption": "Legacy tooling and enterprise restrictions holding back delivery.",
+          "background": "tinted"
+        },
+        {
+          "type": "list",
+          "label": "Objectives",
+          "title": "The mandate",
+          "variant": "check",
+          "columns": 2,
+          "background": "white",
+          "items": [
+            "Build a modern internal dashboard platform from the ground up",
+            "Modernize backend infrastructure to supported Node.js LTS",
+            "Improve collaboration between frontend and backend teams",
+            "Eliminate bottlenecks from VPN and package restrictions",
+            "Create a scalable foundation for future internal apps"
+          ]
+        },
+        {
+          "type": "narrative",
+          "label": "Our Solution",
+          "title": "New architecture, modern runtime, and the practices to sustain it",
+          "body": [
+            "As lead engineers, we established a new enterprise dashboard architecture on React, Node.js, GraphQL, MongoDB, Salesforce integrations, and AWS — with Python automation where it made sense. We led both frontend and backend teams through planning, implementation, and release.",
+            "We directed the migration of Node.js from legacy versions to the latest LTS, resolved gnarly npm dependency issues inside a locked-down VPN environment, and introduced code review standards and delivery practices that made releases predictable and collaboration smooth."
+          ],
+          "image": "/images/case-studies/enterprise-digital-transformation/solution.png",
+          "imageCaption": "A modern, API-first internal dashboard platform.",
+          "reversed": true,
+          "background": "white"
+        },
+        {
+          "type": "list",
+          "label": "Leadership & Technical Contributions",
+          "title": "How we led the transformation",
+          "variant": "check",
+          "columns": 2,
+          "background": "tinted",
+          "items": [
+            "Architected and delivered the dashboard platform from scratch",
+            "Led frontend and backend teams from planning to release",
+            "Migrated Node.js from legacy to latest LTS for security & stability",
+            "Resolved enterprise VPN dependency issues, restoring productivity",
+            "Established code review standards and delivery practices",
+            "Introduced modular, API-first, reusable component architecture"
+          ]
+        },
+        {
+          "type": "showcase",
+          "title": "A platform built to scale with the org",
+          "caption": "Modular architecture and reusable components made onboarding faster and delivery consistent.",
+          "image": "/images/case-studies/enterprise-digital-transformation/showcase.png",
+          "background": "white"
+        },
+        {
+          "type": "stats",
+          "label": "Business Impact",
+          "title": "Measurable transformation",
+          "background": "brand",
+          "stats": [
+            { "value": "40%", "label": "faster feature delivery" },
+            { "value": "Latest LTS", "label": "secure, maintainable runtime" },
+            { "value": "Multi-team", "label": "aligned frontend & backend" },
+            { "value": "↓ Risk", "label": "reduced infrastructure risk & debt" }
+          ]
+        },
+        {
+          "type": "capabilities",
+          "label": "Capabilities",
+          "title": "Capability to business value",
+          "background": "white",
+          "rows": [
+            { "capability": "Platform Architecture", "value": "Modern, scalable internal dashboard" },
+            { "capability": "Engineering Leadership", "value": "Aligned frontend & backend delivery" },
+            { "capability": "Node.js Modernization", "value": "Improved security and maintainability" },
+            { "capability": "Enterprise Problem Solving", "value": "Restored developer productivity" },
+            { "capability": "Process Improvements", "value": "Predictable releases and collaboration" },
+            { "capability": "Cloud & Integrations", "value": "A future-ready enterprise platform" }
+          ]
+        },
+        {
+          "type": "techStack",
+          "label": "Technology",
+          "title": "Built with",
+          "background": "tinted",
+          "items": ["Node.js", "React", "MongoDB", "GraphQL", "Salesforce", "AWS", "Python", "REST APIs", "Git", "Enterprise Architecture"]
+        },
+        {
+          "type": "quote",
+          "background": "blue",
+          "quote": "Oarlock Labs brought the engineering leadership we needed — modernizing our platform and getting our teams shipping like never before.",
+          "author": "Engineering Director",
+          "role": "Global Sportswear & Retail Enterprise"
+        }
+      ]
+    },
+    {
+      "slug": "endpoint-security-platform",
+      "title": "Enterprise Endpoint Security Platform",
+      "client": "Enterprise Cybersecurity Organization",
+      "industry": "Cybersecurity",
+      "services": ["Backend Engineering", "Security Dashboards", "Virtualization & QA", "Cross-Platform Agents"],
+      "summary": "We helped build a scalable platform that secures thousands of Windows and Linux endpoints for global enterprises — delivering high-performance backend services, security dashboards, VMware-automated testing, and cross-platform endpoint agents.",
+      "image": "/images/case-studies/endpoint-security-platform/hero.png",
+      "heroEyebrow": "Cybersecurity · Enterprise Scale",
+      "featured": false,
+      "heroMetrics": [
+        { "value": "10K+", "label": "endpoints secured" },
+        { "value": "3x", "label": "faster vulnerability detection" },
+        { "value": "80%", "label": "faster QA provisioning" },
+        { "value": "2 OS", "label": "Windows + Linux agents" }
+      ],
+      "confidentiality": "This case study has been generalized to protect client confidentiality. It reflects the engineering approach, technical leadership, and business outcomes without disclosing proprietary implementation details.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "label": "The Challenge",
+          "title": "Securing massive fleets across two operating systems",
+          "body": [
+            "Enterprise customers were managing huge fleets of endpoints spread across Windows and Linux. Their security teams needed accurate vulnerability scanning, centralized visibility, and reliable remediation — without ever compromising platform stability.",
+            "Just as critically, the engineering team needed to ship product improvements fast. But manual QA environments were slow to provision and error-prone, throttling release velocity for a product where speed directly affects customers' security posture."
+          ],
+          "image": "/images/case-studies/endpoint-security-platform/challenge.png",
+          "imageCaption": "Thousands of Windows and Linux endpoints to monitor and secure.",
+          "background": "tinted"
+        },
+        {
+          "type": "list",
+          "label": "Objectives",
+          "title": "What the platform needed",
+          "variant": "check",
+          "columns": 2,
+          "background": "white",
+          "items": [
+            "Improve endpoint scanning performance",
+            "Build intuitive security management interfaces",
+            "Simplify QA through virtualization",
+            "Support both Linux and Windows agents",
+            "Increase engineering productivity and release reliability"
+          ]
+        },
+        {
+          "type": "narrative",
+          "label": "Our Solution",
+          "title": "High-performance backend, unified dashboards, automated QA",
+          "body": [
+            "We built high-performance Node.js backend services powering enterprise security scanning, and React dashboards that give security teams a single place to monitor endpoint health, analyze vulnerabilities, and drive remediation workflows.",
+            "To accelerate delivery, we designed VMware-powered virtualized testing environments that spin up automatically — cutting QA provisioning time dramatically. We also contributed to the Windows and Linux endpoint agents and improved deployment workflows across the board."
+          ],
+          "image": "/images/case-studies/endpoint-security-platform/solution.png",
+          "imageCaption": "A unified security operations dashboard for vulnerability monitoring.",
+          "reversed": true,
+          "background": "white"
+        },
+        {
+          "type": "flow",
+          "label": "Architecture",
+          "title": "From endpoint to remediation",
+          "background": "brand",
+          "steps": [
+            "Endpoint Agents",
+            "Node.js Scanning APIs",
+            "Vulnerability Analysis",
+            "React Security Dashboard",
+            "Remediation Workflow"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "Key Contributions",
+          "title": "What we delivered",
+          "variant": "check",
+          "columns": 2,
+          "background": "tinted",
+          "items": [
+            "Scalable Node.js REST APIs for enterprise security scanning",
+            "React dashboards for vulnerability monitoring & operations",
+            "VMware-based virtualized testing environments",
+            "Contributions to Linux and Windows endpoint agents",
+            "Improved deployment workflows with security engineers",
+            "Mentored engineers, reducing onboarding time"
+          ]
+        },
+        {
+          "type": "showcase",
+          "title": "Automated QA at enterprise scale",
+          "caption": "VMware-driven environments replaced slow, manual setup with fast, reliable, repeatable testing.",
+          "image": "/images/case-studies/endpoint-security-platform/showcase.png",
+          "background": "white"
+        },
+        {
+          "type": "stats",
+          "label": "Business Impact",
+          "title": "Stronger security, faster delivery",
+          "background": "brand",
+          "stats": [
+            { "value": "10K+", "label": "endpoints monitored across enterprises" },
+            { "value": "3x", "label": "faster vulnerability detection" },
+            { "value": "80%", "label": "reduction in QA provisioning time" },
+            { "value": "2 OS", "label": "consistent Windows + Linux support" }
+          ]
+        },
+        {
+          "type": "capabilities",
+          "label": "Capabilities",
+          "title": "Capability to business value",
+          "background": "white",
+          "rows": [
+            { "capability": "Node.js APIs", "value": "High-performance backend security services" },
+            { "capability": "React Dashboard", "value": "Centralized security operations" },
+            { "capability": "VMware Automation", "value": "Faster QA and reliable testing" },
+            { "capability": "Cross-platform Agents", "value": "Consistent Windows & Linux support" },
+            { "capability": "Engineering Mentorship", "value": "Improved delivery and onboarding" }
+          ]
+        },
+        {
+          "type": "techStack",
+          "label": "Technology",
+          "title": "Built with",
+          "background": "tinted",
+          "items": ["Node.js", "React", "REST APIs", "VMware", "Linux", "Windows", "Endpoint Security", "Virtualization", "JavaScript", "Git"]
+        },
+        {
+          "type": "quote",
+          "background": "blue",
+          "quote": "Oarlock Labs strengthened both our product and our process — faster scans for customers, and faster releases for us.",
+          "author": "VP of Engineering",
+          "role": "Enterprise Cybersecurity Organization"
+        }
+      ]
+    },
+    {
+      "slug": "who-disease-analytics",
+      "title": "WHO Disease Analytics & Visualization Platform",
+      "client": "World Health Organization Initiative",
+      "industry": "Healthcare / Public Health Analytics",
+      "services": ["Backend Architecture", "Performance Engineering", "Data Visualization", "Cloud & Serverless"],
+      "summary": "We built a high-performance analytics platform for a WHO initiative that generates thousands of disease-trend charts server-side — engineering a virtual-DOM SVG rendering pipeline that cut report generation from weeks of manual effort to about 30 minutes.",
+      "image": "/images/case-studies/who-disease-analytics/hero.png",
+      "heroEyebrow": "Public Health · Performance Engineering",
+      "featured": true,
+      "heroMetrics": [
+        { "value": "Weeks → 30 min", "label": "report generation time" },
+        { "value": "1000s", "label": "of SVG charts server-side" },
+        { "value": "60%", "label": "lower infrastructure cost" },
+        { "value": "Azure", "label": "serverless at scale" }
+      ],
+      "confidentiality": "This case study describes the engineering approach and outcomes at a high level, without disclosing sensitive data or proprietary implementation details.",
+      "blocks": [
+        {
+          "type": "narrative",
+          "label": "The Challenge",
+          "title": "Thousands of charts, without a browser in sight",
+          "body": [
+            "A World Health Organization initiative needed to receive webhook events, pull disease statistics from MySQL, generate year-wise visualizations, and surface everything through monitoring dashboards. The core engineering problem was brutal: generating thousands of SVG graphs on the backend using Node.js.",
+            "Traditional chart libraries depend on a full browser engine like Chromium via Puppeteer. At this scale, that meant excessive CPU and memory usage, painfully slow execution, and instability under heavy workloads — the kind of fragility you can't afford in a public-health reporting system."
+          ],
+          "image": "/images/case-studies/who-disease-analytics/challenge.png",
+          "imageCaption": "Generating disease-trend visualizations at massive scale.",
+          "background": "tinted"
+        },
+        {
+          "type": "list",
+          "label": "Objectives",
+          "title": "What success looked like",
+          "variant": "check",
+          "columns": 2,
+          "background": "white",
+          "items": [
+            "Automate end-to-end report generation",
+            "Generate scalable SVG charts entirely on the backend",
+            "Reduce infrastructure cost",
+            "Improve reliability and deployment scalability",
+            "Provide operational dashboards for engineering teams"
+          ]
+        },
+        {
+          "type": "narrative",
+          "label": "Technical Innovation",
+          "title": "A virtual-DOM SVG pipeline that skips the browser entirely",
+          "body": [
+            "Instead of rendering charts inside a real browser, we implemented a lightweight virtual-DOM approach in Node.js that generates SVG elements directly. This eliminated all browser overhead while keeping rendering quality perfectly consistent.",
+            "The result was dramatic: a process that had taken months of manual effort and unstable automation now completes bulk generation in roughly 30 minutes — reliably, at scale, and at a fraction of the infrastructure cost."
+          ],
+          "image": "/images/case-studies/who-disease-analytics/solution.png",
+          "imageCaption": "Server-side SVG rendering via a virtual DOM — no headless browser required.",
+          "reversed": true,
+          "background": "white"
+        },
+        {
+          "type": "flow",
+          "label": "Architecture",
+          "title": "The end-to-end pipeline",
+          "background": "brand",
+          "steps": [
+            "Webhook Event",
+            "Node.js Service",
+            "Internal API → MySQL",
+            "Data Transformation",
+            "Virtual-DOM SVG Rendering",
+            "Report Generation",
+            "Azure Deployment"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "Role & Contributions",
+          "title": "What we engineered",
+          "variant": "check",
+          "columns": 2,
+          "background": "tinted",
+          "items": [
+            "Designed the backend workflow in Node.js",
+            "Integrated webhook-based event processing",
+            "Built API integration with MySQL datasets",
+            "Created the server-side SVG rendering pipeline",
+            "Optimized memory and CPU utilization",
+            "Built a React operational dashboard for logs & maintenance",
+            "Deployed on Azure with serverless services and WebJobs"
+          ]
+        },
+        {
+          "type": "showcase",
+          "title": "Insights delivered in minutes, not months",
+          "caption": "Decision-makers get reliable disease-trend visualizations fast, while engineers monitor everything from one dashboard.",
+          "image": "/images/case-studies/who-disease-analytics/showcase.png",
+          "background": "white"
+        },
+        {
+          "type": "stats",
+          "label": "Impact",
+          "title": "Performance engineering that changed the game",
+          "background": "brand",
+          "stats": [
+            { "value": "Weeks → 30 min", "label": "bulk report generation" },
+            { "value": "1000s", "label": "of charts rendered reliably" },
+            { "value": "60%", "label": "lower infrastructure consumption" },
+            { "value": "24/7", "label": "stable backend rendering at scale" }
+          ]
+        },
+        {
+          "type": "capabilities",
+          "label": "Capabilities",
+          "title": "Capability to client value",
+          "background": "white",
+          "rows": [
+            { "capability": "Virtual-DOM SVG Rendering", "value": "Fast, browser-free chart generation" },
+            { "capability": "Performance Optimization", "value": "Lower cost and higher reliability" },
+            { "capability": "Azure Serverless", "value": "Scalable background processing" },
+            { "capability": "React Dashboard", "value": "Operational visibility and monitoring" },
+            { "capability": "API Orchestration", "value": "Reliable data pipelines from MySQL" }
+          ]
+        },
+        {
+          "type": "techStack",
+          "label": "Technology",
+          "title": "Built with",
+          "background": "tinted",
+          "items": ["Node.js", "React", "JavaScript", "MySQL", "REST APIs", "SVG", "Virtual DOM", "Azure App Services", "Azure WebJobs", "Serverless", "Git"]
+        },
+        {
+          "type": "quote",
+          "background": "blue",
+          "quote": "Removing unnecessary runtime dependencies produced a bigger win than any amount of scaling — reports that once took weeks now take minutes.",
+          "author": "Engineering Lead",
+          "role": "WHO Analytics Initiative"
+        }
+      ]
+    }
+  ]
+}

@@ -1,18 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumb } from "@/components/ui/PageHero";
-import { SectionDivider } from "@/components/ui/SectionDivider";
-import { FeatureBlock } from "@/components/ui/FeatureBlock";
 import { WeFocusBanner } from "@/components/sections/WeFocusBanner";
 import {
   CaseStudyHero,
-  CaseStudyResults,
+  CaseStudyBlocks,
+  CaseStudyConfidentiality,
+  CaseStudyCta,
 } from "@/components/case-studies/CaseStudyDetailSections";
-import {
-  caseStudies,
-  getCaseStudyBySlug,
-} from "@/lib/case-studies-data";
+import { caseStudies, getCaseStudyBySlug } from "@/lib/case-studies-data";
 
 interface CaseStudyPageProps {
   params: Promise<{ slug: string }>;
@@ -51,23 +47,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
 
       <CaseStudyHero study={study} />
 
-      {study.sections.map((section) => (
-        <div key={section.label}>
-          <div className="site-container">
-            <SectionDivider label={section.label} />
-          </div>
-          <FeatureBlock
-            title={section.title}
-            description={section.description}
-            image={section.image}
-            imageAlt={section.title}
-            reversed={section.reversed}
-            tinted={section.tinted}
-          />
-        </div>
-      ))}
-
-      <CaseStudyResults results={study.results} />
+      <CaseStudyBlocks blocks={study.blocks} />
 
       <WeFocusBanner
         title="Want results like this for your business?"
@@ -75,17 +55,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         buttonHref="/contact"
       />
 
-      <section className="site-container py-8 flex flex-col sm:flex-row gap-4 justify-center items-center">
-        <Link
-          href="/case-studies"
-          className="btn-outline-brand w-full sm:w-auto text-center"
-        >
-          ← All Case Studies
-        </Link>
-        <Link href="/contact" className="btn-brand w-full sm:w-auto text-center">
-          Get A Free Quote
-        </Link>
-      </section>
+      {study.confidentiality && (
+        <CaseStudyConfidentiality note={study.confidentiality} />
+      )}
+
+      <CaseStudyCta />
     </div>
   );
 }

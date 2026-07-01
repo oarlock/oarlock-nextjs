@@ -16,8 +16,8 @@ export default function CaseStudiesPage() {
     <div className="flex flex-col bg-white">
       <PageHero
         eyebrow="Case Studies"
-        title="Projects we've delivered for our clients"
-        description="Real work, real results — from AI-integrated MVPs and web platforms to hospitality digital solutions."
+        title="Enterprise platforms we've engineered"
+        description="Real work, real results — from AI-powered modernization and secure fintech platforms to enterprise security, engineering leadership, and high-performance analytics."
       />
 
       <section className="site-container py-10 sm:py-14 lg:py-16">
@@ -35,6 +35,7 @@ export default function CaseStudiesPage() {
                   width={320}
                   height={200}
                   className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  unoptimized
                 />
               </div>
               <div className="p-5 sm:p-6">

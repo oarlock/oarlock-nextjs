@@ -6,10 +6,28 @@ import { Footer } from "@/components/layout/Footer";
 import { brand } from "@/lib/brand";
 
 export const metadata: Metadata = {
-  title: brand.name,
-  description: brand.descriptor,
+  metadataBase: new URL("https://oarlocklabs.com"),
+  title: {
+    default: brand.name,
+    template: `%s | ${brand.name}`,
+  },
+  description: brand.tagline,
   icons: {
     icon: "/icons/Oarlock_logo.png",
+    apple: "/icons/Oarlock_logo.png",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/",
+    siteName: brand.name,
+    title: brand.name,
+    description: brand.tagline,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: brand.name,
+    description: brand.tagline,
   },
 };
 
